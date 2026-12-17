@@ -1,10 +1,10 @@
 {
-  "name": "ics-rfc5545-check",
+  "name": "@ggmu1987/ics-check",
   "version": "1.0.0",
   "description": "Zero-dependency RFC 5545 iCalendar (.ics) syntax checker for CRLF, 75-octet line folding, UID/DTSTAMP, and overnight DTEND bounds.",
   "type": "module",
   "bin": {
-    "ics-rfc5545-check": "scripts/check-ics.mjs"
+    "ics-check": "scripts/check-ics.mjs"
   },
   "scripts": {
     "test": "node scripts/check-ics.mjs examples/valid-syllabus.ics"

@@ -35,13 +35,13 @@ Strict calendar parsers (Google Calendar, Apple Calendar, Outlook) break silentl
 
 ---
 
-## 3. Try the CLI (`npx ics-rfc5545-check`) & Fixtures
+## 3. Try the CLI (`npx @ggmu1987/ics-check`) & Fixtures
 
 Run directly via `npx` or inspect the two RFC 5545 sample fixtures in this repository with our zero-dependency Node CLI (`scripts/check-ics.mjs`):
 
 ```bash
 # Quick run via npx on any local .ics export
-npx ics-rfc5545-check path/to/calendar.ics
+npx @ggmu1987/ics-check path/to/calendar.ics
 
 # Or run locally from this repo: passes cleanly (exit 0)
 node scripts/check-ics.mjs examples/valid-syllabus.ics
