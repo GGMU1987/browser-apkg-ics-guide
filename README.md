@@ -2,7 +2,7 @@
 
 Technical notes, edge-case fixtures, and a zero-dependency validator CLI compiled from building **[SyllaDeck](https://sylladeck.com)**—a browser-side study and calendar converter that compiles native SQLite `.apkg` flashcard packages and standards-compliant `.ics` calendars locally in memory without server-side file retention.
 
-> Live browser tools: **[Free ICS Validator & Repair Tool](https://sylladeck.com/ics-validator)** · **[Syllabus PDF to Google Calendar](https://sylladeck.com/syllabus-to-calendar)** · **[PDF & Textbook Slicer to Anki (.apkg)](https://sylladeck.com/pdf-to-anki)**
+> Live browser tools: **[Free ICS Validator & Repair Tool](https://sylladeck.com/ics-validator)** · **[Free APKG Viewer & CSV Exporter](https://sylladeck.com/apkg-viewer)** · **[Syllabus PDF to Google Calendar](https://sylladeck.com/syllabus-to-calendar)** · **[PDF & Textbook Slicer to Anki (.apkg)](https://sylladeck.com/pdf-to-anki)**
 
 ---
 
@@ -35,19 +35,22 @@ Strict calendar parsers (Google Calendar, Apple Calendar, Outlook) break silentl
 
 ---
 
-## 3. Try the Local Validator CLI & Fixtures
+## 3. Try the CLI (`npx ics-rfc5545-check`) & Fixtures
 
-This repository includes two RFC 5545 sample fixtures and a zero-dependency Node script (`scripts/check-ics.mjs`) to verify `.ics` exports locally:
+Run directly via `npx` or inspect the two RFC 5545 sample fixtures in this repository with our zero-dependency Node CLI (`scripts/check-ics.mjs`):
 
 ```bash
-# Passes cleanly (exit 0)
+# Quick run via npx on any local .ics export
+npx ics-rfc5545-check path/to/calendar.ics
+
+# Or run locally from this repo: passes cleanly (exit 0)
 node scripts/check-ics.mjs examples/valid-syllabus.ics
 
-# Flags unfolded >75-byte line, LF line endings, missing UID/DTSTAMP, and inverted overnight DTEND
+# Flags unfolded >75-byte line, LF line endings, missing UID/DTSTAMP, and inverted overnight DTEND (exit 1)
 node scripts/check-ics.mjs examples/broken-sample.ics
 ```
 
-Prefer a visual browser tool with automatic one-click repair and clean `.ics` download? Use the **[Free SyllaDeck ICS Validator](https://sylladeck.com/ics-validator)** (100% client-side, zero signup).
+Prefer visual browser tools with one-click auto-repair or `.apkg` inspection? Use the **[Free SyllaDeck ICS Validator](https://sylladeck.com/ics-validator)** and **[Free SyllaDeck APKG Viewer & CSV Exporter](https://sylladeck.com/apkg-viewer)** (100% client-side, zero signup).
 
 ---
 

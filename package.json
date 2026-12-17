@@ -1,0 +1,41 @@
+{
+  "name": "ics-rfc5545-check",
+  "version": "1.0.0",
+  "description": "Zero-dependency RFC 5545 iCalendar (.ics) syntax checker for CRLF, 75-octet line folding, UID/DTSTAMP, and overnight DTEND bounds.",
+  "type": "module",
+  "bin": {
+    "ics-rfc5545-check": "scripts/check-ics.mjs"
+  },
+  "scripts": {
+    "test": "node scripts/check-ics.mjs examples/valid-syllabus.ics"
+  },
+  "keywords": [
+    "ics",
+    "icalendar",
+    "rfc5545",
+    "calendar",
+    "validator",
+    "google-calendar",
+    "anki",
+    "apkg"
+  ],
+  "author": "SyllaDeck",
+  "license": "MIT",
+  "homepage": "https://sylladeck.com/ics-validator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GGMU1987/browser-apkg-ics-guide.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GGMU1987/browser-apkg-ics-guide/issues"
+  },
+  "files": [
+    "scripts/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
